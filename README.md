@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Shahd Gaafar! 👋
+# Hi, I'm Shahd Gaafar! 
 
 ### BIS Student | Exploring Data Engineering 
 
@@ -18,17 +18,18 @@ I'm a **Business Information Systems (BIS)** student with an interest in **Data 
 
 > Tools change. Concepts remain.
 
-![Databases](https://img.shields.io/badge/Databases-303B4B)
-![Data Management](https://img.shields.io/badge/Data_Management-303B4B)
-![Data Processing](https://img.shields.io/badge/Data_Processing-303B4B)
-![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-303B4B)
-![Data Pipelines](https://img.shields.io/badge/Data_Pipelines-303B4B)
+<p align="center">
+  <img src="https://img.shields.io/badge/Databases-303B4B" />
+  <img src="https://img.shields.io/badge/Data_Management-303B4B" />
+  <img src="https://img.shields.io/badge/Data_Processing-303B4B" />
+  <img src="https://img.shields.io/badge/Data_Warehousing-303B4B" />
+  <img src="https://img.shields.io/badge/Data_Pipelines-303B4B" />
+</p>
 
 ---
 
 ## ⚙️ Currently Exploring — Data Engineering
 
-Learning and practicing new technologies:
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,postgres,git,github&theme=dark" />
@@ -36,7 +37,7 @@ Learning and practicing new technologies:
 
 ---
 
-## 💡 Interested in Exploring
+## 🔭 Interested in Exploring
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,docker&theme=dark" />
