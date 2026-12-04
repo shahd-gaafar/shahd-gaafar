@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Shahd Gaafar👋
 
-<!--
-**shahd-gaafar/shahd-gaafar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BIS Student | Exploring Data Engineering 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👋 About Me
+
+I'm a Business Information Systems (BIS) student with an interest in Data Engineering and the world of data.
+
+I'm at the beginning of my learning journey, exploring the fundamentals of data and technology, and gradually building my technical skills.
+
+I enjoy learning new things, solving problems, and understanding how things work.
+
+---
+
+## 🧠 Fundamentals & Core Concepts
+
+> Tools change. Concepts remain.
+
+![Databases](https://img.shields.io/badge/Databases-303B4B)
+![Data Management](https://img.shields.io/badge/Data_Management-303B4B)
+![Data Processing](https://img.shields.io/badge/Data_Processing-303B4B)
+![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-303B4B)
+![Data Pipelines](https://img.shields.io/badge/Data_Pipelines-303B4B)
+
+---
+
+## ⚙️ Currently Exploring — Data Engineering
+
+*Learning and practicing new technologies.*
+
+- Python
+- SQL
+- Git & GitHub
+
+---
+
+## 💡 Interested in Exploring 
+
+- Apache Airflow
+- Apache Spark
+- Linux
+- Docker
+- dbt
+
+---
+
+✨ *Learning step by step, one project at a time!*
