@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Shahd! 👋
+# Hi, I'm Shahd Gaafar 👋
 
-### BIS Student | Exploring Data Engineering 🌱
+### BIS Student | Exploring Data Engineering 
 
 </div>
 
