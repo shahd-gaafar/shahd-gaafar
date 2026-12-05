@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Shahd Gaafar! 
+# Hi, I'm Shahd Gaafar 
 
 ### BIS Student | Exploring Data Engineering 
 
@@ -37,7 +37,7 @@ I'm a **Business Information Systems (BIS)** student with an interest in **Data 
 
 ---
 
-## 🔭 Interested in Exploring
+## 💡 Interested in Exploring
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,docker&theme=dark" />
